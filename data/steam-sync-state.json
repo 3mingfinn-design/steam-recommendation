@@ -1,5 +1,5 @@
 {
-  "lastCatalogSync": 1796939674,
+  "lastCatalogSync": 1796995630,
   "details": {
     "10": {
       "lastModified": 1745368572,
@@ -886,7 +886,7 @@
       "status": "indexed"
     },
     "8870": {
-      "lastModified": 1796925657,
+      "lastModified": 1796959413,
       "status": "indexed"
     },
     "8880": {
@@ -5610,7 +5610,7 @@
       "status": "indexed"
     },
     "214730": {
-      "lastModified": 1782409918,
+      "lastModified": 1796994652,
       "status": "indexed"
     },
     "214770": {
@@ -5722,7 +5722,7 @@
       "status": "indexed"
     },
     "216150": {
-      "lastModified": 1796862865,
+      "lastModified": 1796950813,
       "status": "excluded"
     },
     "216210": {
@@ -6502,7 +6502,7 @@
       "status": "excluded"
     },
     "230410": {
-      "lastModified": 1796833340,
+      "lastModified": 1796961151,
       "status": "indexed"
     },
     "230650": {
@@ -10138,7 +10138,7 @@
       "status": "indexed"
     },
     "274520": {
-      "lastModified": 1796661798,
+      "lastModified": 1796993240,
       "status": "indexed"
     },
     "274560": {
@@ -16198,7 +16198,7 @@
       "status": "indexed"
     },
     "329430": {
-      "lastModified": 1741378961,
+      "lastModified": 1796995028,
       "status": "indexed"
     },
     "329440": {
@@ -20954,7 +20954,7 @@
       "status": "indexed"
     },
     "361420": {
-      "lastModified": 1796921950,
+      "lastModified": 1796940557,
       "status": "indexed"
     },
     "361430": {
@@ -24934,7 +24934,7 @@
       "status": "indexed"
     },
     "388860": {
-      "lastModified": 1775684480,
+      "lastModified": 1796959613,
       "status": "excluded"
     },
     "388880": {
@@ -27710,11 +27710,11 @@
       "status": "indexed"
     },
     "409710": {
-      "lastModified": 1796925760,
+      "lastModified": 1796959594,
       "status": "indexed"
     },
     "409720": {
-      "lastModified": 1796925703,
+      "lastModified": 1796959757,
       "status": "indexed"
     },
     "409730": {
@@ -31078,7 +31078,7 @@
       "status": "indexed"
     },
     "436230": {
-      "lastModified": 1790842624,
+      "lastModified": 1796989767,
       "status": "indexed"
     },
     "436240": {
@@ -32622,7 +32622,7 @@
       "status": "indexed"
     },
     "448380": {
-      "lastModified": 1790403911,
+      "lastModified": 1796994116,
       "status": "indexed"
     },
     "448390": {
@@ -32782,7 +32782,7 @@
       "status": "indexed"
     },
     "449040": {
-      "lastModified": 1749983882,
+      "lastModified": 1796989108,
       "status": "indexed"
     },
     "449050": {
@@ -34902,7 +34902,7 @@
       "status": "indexed"
     },
     "463530": {
-      "lastModified": 1796661705,
+      "lastModified": 1796993369,
       "status": "indexed"
     },
     "463540": {
@@ -35579,6 +35579,10 @@
     },
     "467720": {
       "lastModified": 1793816414,
+      "status": "excluded"
+    },
+    "467730": {
+      "lastModified": 1796992773,
       "status": "excluded"
     },
     "467740": {
@@ -36766,7 +36770,7 @@
       "status": "indexed"
     },
     "485610": {
-      "lastModified": 1796890284,
+      "lastModified": 1796986584,
       "status": "indexed"
     },
     "485620": {
@@ -44318,7 +44322,7 @@
       "status": "indexed"
     },
     "538030": {
-      "lastModified": 1796662603,
+      "lastModified": 1796993559,
       "status": "indexed"
     },
     "538040": {
@@ -46590,7 +46594,7 @@
       "status": "indexed"
     },
     "553260": {
-      "lastModified": 1796522118,
+      "lastModified": 1796987353,
       "status": "indexed"
     },
     "553290": {
@@ -49294,7 +49298,7 @@
       "status": "indexed"
     },
     "572630": {
-      "lastModified": 1723607003,
+      "lastModified": 1796968568,
       "status": "indexed"
     },
     "572640": {
@@ -51626,7 +51630,7 @@
       "status": "indexed"
     },
     "588650": {
-      "lastModified": 1779086887,
+      "lastModified": 1796953849,
       "status": "indexed"
     },
     "588690": {
@@ -53890,7 +53894,7 @@
       "status": "indexed"
     },
     "604060": {
-      "lastModified": 1796059015,
+      "lastModified": 1796981714,
       "status": "indexed"
     },
     "604140": {
@@ -58246,7 +58250,7 @@
       "status": "indexed"
     },
     "641320": {
-      "lastModified": 1792319371,
+      "lastModified": 1796986035,
       "status": "indexed"
     },
     "641590": {
@@ -58890,7 +58894,7 @@
       "status": "indexed"
     },
     "647280": {
-      "lastModified": 1649905293,
+      "lastModified": 1796987201,
       "status": "indexed"
     },
     "647500": {
@@ -60582,7 +60586,7 @@
       "status": "indexed"
     },
     "658100": {
-      "lastModified": 1796852918,
+      "lastModified": 1796980378,
       "status": "excluded"
     },
     "658120": {
@@ -61662,7 +61666,7 @@
       "status": "indexed"
     },
     "664370": {
-      "lastModified": 1796840094,
+      "lastModified": 1796993660,
       "status": "excluded"
     },
     "664420": {
@@ -65098,7 +65102,7 @@
       "status": "excluded"
     },
     "683390": {
-      "lastModified": 1796649237,
+      "lastModified": 1796992243,
       "status": "excluded"
     },
     "683430": {
@@ -72122,7 +72126,7 @@
       "status": "indexed"
     },
     "728770": {
-      "lastModified": 1704950296,
+      "lastModified": 1796980852,
       "status": "excluded"
     },
     "728830": {
@@ -78126,7 +78130,7 @@
       "status": "indexed"
     },
     "767560": {
-      "lastModified": 1790758165,
+      "lastModified": 1796990741,
       "status": "indexed"
     },
     "767590": {
@@ -78314,7 +78318,7 @@
       "status": "indexed"
     },
     "769110": {
-      "lastModified": 1649904926,
+      "lastModified": 1796987478,
       "status": "indexed"
     },
     "769150": {
@@ -79598,7 +79602,7 @@
       "status": "indexed"
     },
     "777150": {
-      "lastModified": 1792825629,
+      "lastModified": 1796947425,
       "status": "indexed"
     },
     "777160": {
@@ -80186,7 +80190,7 @@
       "status": "indexed"
     },
     "780310": {
-      "lastModified": 1795124390,
+      "lastModified": 1796993923,
       "status": "indexed"
     },
     "780320": {
@@ -86110,7 +86114,7 @@
       "status": "indexed"
     },
     "818360": {
-      "lastModified": 1774696299,
+      "lastModified": 1796995520,
       "status": "indexed"
     },
     "818370": {
@@ -90222,7 +90226,7 @@
       "status": "indexed"
     },
     "845940": {
-      "lastModified": 1771101567,
+      "lastModified": 1796940039,
       "status": "indexed"
     },
     "845950": {
@@ -91186,7 +91190,7 @@
       "status": "indexed"
     },
     "852420": {
-      "lastModified": 1796336507,
+      "lastModified": 1796944940,
       "status": "excluded"
     },
     "852450": {
@@ -91534,7 +91538,7 @@
       "status": "indexed"
     },
     "854850": {
-      "lastModified": 1796910409,
+      "lastModified": 1796954947,
       "status": "excluded"
     },
     "854860": {
@@ -95860,6 +95864,10 @@
     "881620": {
       "lastModified": 1534351723,
       "status": "indexed"
+    },
+    "881630": {
+      "lastModified": 1796969511,
+      "status": "excluded"
     },
     "881670": {
       "lastModified": 1575414877,
@@ -100822,7 +100830,7 @@
       "status": "indexed"
     },
     "916100": {
-      "lastModified": 1790842622,
+      "lastModified": 1796989806,
       "status": "indexed"
     },
     "916120": {
@@ -101042,7 +101050,7 @@
       "status": "indexed"
     },
     "917720": {
-      "lastModified": 1790856304,
+      "lastModified": 1796989511,
       "status": "indexed"
     },
     "917740": {
@@ -107262,7 +107270,7 @@
       "status": "indexed"
     },
     "961190": {
-      "lastModified": 1590967510,
+      "lastModified": 1796939942,
       "status": "indexed"
     },
     "961200": {
@@ -110270,7 +110278,7 @@
       "status": "indexed"
     },
     "981600": {
-      "lastModified": 1796761622,
+      "lastModified": 1796943226,
       "status": "indexed"
     },
     "981620": {
@@ -110982,7 +110990,7 @@
       "status": "indexed"
     },
     "986280": {
-      "lastModified": 1796875691,
+      "lastModified": 1796958656,
       "status": "indexed"
     },
     "986310": {
@@ -116050,7 +116058,7 @@
       "status": "indexed"
     },
     "1020280": {
-      "lastModified": 1796844243,
+      "lastModified": 1796940955,
       "status": "excluded"
     },
     "1020310": {
@@ -117066,7 +117074,7 @@
       "status": "indexed"
     },
     "1027570": {
-      "lastModified": 1739803823,
+      "lastModified": 1796940164,
       "status": "excluded"
     },
     "1027600": {
@@ -123214,7 +123222,7 @@
       "status": "indexed"
     },
     "1064350": {
-      "lastModified": 1796558538,
+      "lastModified": 1796994575,
       "status": "excluded"
     },
     "1064360": {
@@ -124650,7 +124658,7 @@
       "status": "indexed"
     },
     "1072620": {
-      "lastModified": 1790842621,
+      "lastModified": 1796989731,
       "status": "indexed"
     },
     "1072640": {
@@ -124830,7 +124838,7 @@
       "status": "indexed"
     },
     "1073790": {
-      "lastModified": 1761164618,
+      "lastModified": 1796965726,
       "status": "indexed"
     },
     "1073810": {
@@ -131354,7 +131362,7 @@
       "status": "indexed"
     },
     "1114910": {
-      "lastModified": 1767033353,
+      "lastModified": 1796987448,
       "status": "indexed"
     },
     "1114940": {
@@ -133854,7 +133862,7 @@
       "status": "indexed"
     },
     "1129520": {
-      "lastModified": 1794592464,
+      "lastModified": 1796991057,
       "status": "excluded"
     },
     "1129540": {
@@ -138990,7 +138998,7 @@
       "status": "indexed"
     },
     "1159090": {
-      "lastModified": 1790842616,
+      "lastModified": 1796989869,
       "status": "indexed"
     },
     "1159150": {
@@ -139794,7 +139802,7 @@
       "status": "indexed"
     },
     "1164060": {
-      "lastModified": 1790842618,
+      "lastModified": 1796989704,
       "status": "indexed"
     },
     "1164100": {
@@ -140098,7 +140106,7 @@
       "status": "indexed"
     },
     "1165990": {
-      "lastModified": 1796084794,
+      "lastModified": 1796948599,
       "status": "indexed"
     },
     "1166000": {
@@ -140770,7 +140778,7 @@
       "status": "indexed"
     },
     "1170230": {
-      "lastModified": 1796776772,
+      "lastModified": 1796959863,
       "status": "indexed"
     },
     "1170250": {
@@ -141702,7 +141710,7 @@
       "status": "indexed"
     },
     "1175250": {
-      "lastModified": 1796472167,
+      "lastModified": 1796987418,
       "status": "indexed"
     },
     "1175320": {
@@ -143862,7 +143870,7 @@
       "status": "excluded"
     },
     "1188960": {
-      "lastModified": 1794478065,
+      "lastModified": 1796987041,
       "status": "excluded"
     },
     "1188970": {
@@ -143962,7 +143970,7 @@
       "status": "indexed"
     },
     "1189410": {
-      "lastModified": 1796633163,
+      "lastModified": 1796940084,
       "status": "excluded"
     },
     "1189440": {
@@ -145766,7 +145774,7 @@
       "status": "indexed"
     },
     "1201230": {
-      "lastModified": 1796899236,
+      "lastModified": 1796972423,
       "status": "indexed"
     },
     "1201240": {
@@ -149286,7 +149294,7 @@
       "status": "indexed"
     },
     "1221300": {
-      "lastModified": 1795920969,
+      "lastModified": 1796965864,
       "status": "indexed"
     },
     "1221310": {
@@ -151982,7 +151990,7 @@
       "status": "indexed"
     },
     "1238190": {
-      "lastModified": 1796901269,
+      "lastModified": 1796979410,
       "status": "excluded"
     },
     "1238220": {
@@ -152722,7 +152730,7 @@
       "status": "indexed"
     },
     "1244090": {
-      "lastModified": 1780931183,
+      "lastModified": 1796951944,
       "status": "indexed"
     },
     "1244140": {
@@ -157962,7 +157970,7 @@
       "status": "indexed"
     },
     "1276170": {
-      "lastModified": 1796472345,
+      "lastModified": 1796987177,
       "status": "indexed"
     },
     "1276290": {
@@ -158294,7 +158302,7 @@
       "status": "indexed"
     },
     "1278350": {
-      "lastModified": 1751419812,
+      "lastModified": 1796945656,
       "status": "indexed"
     },
     "1278360": {
@@ -163038,7 +163046,7 @@
       "status": "indexed"
     },
     "1306180": {
-      "lastModified": 1796159611,
+      "lastModified": 1796945647,
       "status": "indexed"
     },
     "1306210": {
@@ -166494,7 +166502,7 @@
       "status": "indexed"
     },
     "1333350": {
-      "lastModified": 1796710946,
+      "lastModified": 1796968910,
       "status": "indexed"
     },
     "1333360": {
@@ -166734,7 +166742,7 @@
       "status": "excluded"
     },
     "1334570": {
-      "lastModified": 1796813533,
+      "lastModified": 1796979412,
       "status": "excluded"
     },
     "1334580": {
@@ -167034,7 +167042,7 @@
       "status": "indexed"
     },
     "1336490": {
-      "lastModified": 1796662711,
+      "lastModified": 1796993151,
       "status": "indexed"
     },
     "1336560": {
@@ -167702,7 +167710,7 @@
       "status": "excluded"
     },
     "1340720": {
-      "lastModified": 1796230949,
+      "lastModified": 1796995213,
       "status": "excluded"
     },
     "1340730": {
@@ -171770,7 +171778,7 @@
       "status": "indexed"
     },
     "1364780": {
-      "lastModified": 1796690763,
+      "lastModified": 1796962430,
       "status": "indexed"
     },
     "1364800": {
@@ -172230,7 +172238,7 @@
       "status": "indexed"
     },
     "1367710": {
-      "lastModified": 1769669945,
+      "lastModified": 1796978015,
       "status": "indexed"
     },
     "1367720": {
@@ -172310,7 +172318,7 @@
       "status": "indexed"
     },
     "1368140": {
-      "lastModified": 1796661695,
+      "lastModified": 1796993244,
       "status": "indexed"
     },
     "1368160": {
@@ -175138,7 +175146,7 @@
       "status": "indexed"
     },
     "1384160": {
-      "lastModified": 1788400087,
+      "lastModified": 1796974484,
       "status": "indexed"
     },
     "1384170": {
@@ -175494,7 +175502,7 @@
       "status": "indexed"
     },
     "1386040": {
-      "lastModified": 1751419881,
+      "lastModified": 1796945429,
       "status": "indexed"
     },
     "1386090": {
@@ -178090,7 +178098,7 @@
       "status": "indexed"
     },
     "1401200": {
-      "lastModified": 1796165748,
+      "lastModified": 1796981891,
       "status": "indexed"
     },
     "1401220": {
@@ -180306,7 +180314,7 @@
       "status": "indexed"
     },
     "1415010": {
-      "lastModified": 1792573855,
+      "lastModified": 1796971098,
       "status": "indexed"
     },
     "1415020": {
@@ -180342,7 +180350,7 @@
       "status": "indexed"
     },
     "1415230": {
-      "lastModified": 1777048100,
+      "lastModified": 1796958692,
       "status": "excluded"
     },
     "1415250": {
@@ -184402,7 +184410,7 @@
       "status": "indexed"
     },
     "1441100": {
-      "lastModified": 1796006990,
+      "lastModified": 1796981060,
       "status": "excluded"
     },
     "1441120": {
@@ -184578,7 +184586,7 @@
       "status": "indexed"
     },
     "1442250": {
-      "lastModified": 1796929825,
+      "lastModified": 1796957242,
       "status": "indexed"
     },
     "1442300": {
@@ -191738,7 +191746,7 @@
       "status": "indexed"
     },
     "1485730": {
-      "lastModified": 1796915426,
+      "lastModified": 1796994461,
       "status": "indexed"
     },
     "1485840": {
@@ -198078,7 +198086,7 @@
       "status": "excluded"
     },
     "1522280": {
-      "lastModified": 1787033001,
+      "lastModified": 1796978414,
       "status": "indexed"
     },
     "1522300": {
@@ -200434,8 +200442,8 @@
       "status": "indexed"
     },
     "1538210": {
-      "lastModified": 1795290970,
-      "status": "excluded"
+      "lastModified": 1796959705,
+      "status": "indexed"
     },
     "1538240": {
       "lastModified": 1624414643,
@@ -203166,7 +203174,7 @@
       "status": "indexed"
     },
     "1553710": {
-      "lastModified": 1790714447,
+      "lastModified": 1796991150,
       "status": "indexed"
     },
     "1553740": {
@@ -209806,7 +209814,7 @@
       "status": "indexed"
     },
     "1590160": {
-      "lastModified": 1789387867,
+      "lastModified": 1796989660,
       "status": "indexed"
     },
     "1590180": {
@@ -210634,7 +210642,7 @@
       "status": "indexed"
     },
     "1594590": {
-      "lastModified": 1796907601,
+      "lastModified": 1796993614,
       "status": "excluded"
     },
     "1594610": {
@@ -212930,7 +212938,7 @@
       "status": "indexed"
     },
     "1607630": {
-      "lastModified": 1788932207,
+      "lastModified": 1796978589,
       "status": "excluded"
     },
     "1607640": {
@@ -214494,7 +214502,7 @@
       "status": "indexed"
     },
     "1619280": {
-      "lastModified": 1796837224,
+      "lastModified": 1796994277,
       "status": "excluded"
     },
     "1619290": {
@@ -215246,7 +215254,7 @@
       "status": "indexed"
     },
     "1623730": {
-      "lastModified": 1796374668,
+      "lastModified": 1796970183,
       "status": "indexed"
     },
     "1623770": {
@@ -215798,7 +215806,7 @@
       "status": "excluded"
     },
     "1626930": {
-      "lastModified": 1683328439,
+      "lastModified": 1796966851,
       "status": "indexed"
     },
     "1626950": {
@@ -217410,7 +217418,7 @@
       "status": "indexed"
     },
     "1637460": {
-      "lastModified": 1795510599,
+      "lastModified": 1796950354,
       "status": "excluded"
     },
     "1637490": {
@@ -218878,7 +218886,7 @@
       "status": "indexed"
     },
     "1646800": {
-      "lastModified": 1796925482,
+      "lastModified": 1796994409,
       "status": "indexed"
     },
     "1646810": {
@@ -219858,7 +219866,7 @@
       "status": "excluded"
     },
     "1653510": {
-      "lastModified": 1796930165,
+      "lastModified": 1796989581,
       "status": "indexed"
     },
     "1653520": {
@@ -220326,7 +220334,7 @@
       "status": "indexed"
     },
     "1656930": {
-      "lastModified": 1790842460,
+      "lastModified": 1796989658,
       "status": "indexed"
     },
     "1656950": {
@@ -221938,7 +221946,7 @@
       "status": "indexed"
     },
     "1668340": {
-      "lastModified": 1793731389,
+      "lastModified": 1796916208,
       "status": "excluded"
     },
     "1668350": {
@@ -224582,7 +224590,7 @@
       "status": "excluded"
     },
     "1683650": {
-      "lastModified": 1796746148,
+      "lastModified": 1796994098,
       "status": "excluded"
     },
     "1683670": {
@@ -225358,7 +225366,7 @@
       "status": "indexed"
     },
     "1688140": {
-      "lastModified": 1795547972,
+      "lastModified": 1796940268,
       "status": "excluded"
     },
     "1688160": {
@@ -225522,7 +225530,7 @@
       "status": "indexed"
     },
     "1689080": {
-      "lastModified": 1786440923,
+      "lastModified": 1796961766,
       "status": "indexed"
     },
     "1689090": {
@@ -226326,7 +226334,7 @@
       "status": "indexed"
     },
     "1693710": {
-      "lastModified": 1789824965,
+      "lastModified": 1796975050,
       "status": "indexed"
     },
     "1693750": {
@@ -226354,7 +226362,7 @@
       "status": "excluded"
     },
     "1693850": {
-      "lastModified": 1785466334,
+      "lastModified": 1796918165,
       "status": "indexed"
     },
     "1693890": {
@@ -226522,7 +226530,7 @@
       "status": "indexed"
     },
     "1694640": {
-      "lastModified": 1644681875,
+      "lastModified": 1796985096,
       "status": "indexed"
     },
     "1694670": {
@@ -227654,7 +227662,7 @@
       "status": "indexed"
     },
     "1702010": {
-      "lastModified": 1796922488,
+      "lastModified": 1796976825,
       "status": "indexed"
     },
     "1702100": {
@@ -227998,7 +228006,7 @@
       "status": "indexed"
     },
     "1704310": {
-      "lastModified": 1781249245,
+      "lastModified": 1796967511,
       "status": "indexed"
     },
     "1704490": {
@@ -228300,6 +228308,10 @@
     "1706360": {
       "lastModified": 1782387637,
       "status": "indexed"
+    },
+    "1706370": {
+      "lastModified": 1796991410,
+      "status": "excluded"
     },
     "1706390": {
       "lastModified": 1637728090,
@@ -229893,6 +229905,10 @@
       "lastModified": 1785838535,
       "status": "indexed"
     },
+    "1715140": {
+      "lastModified": 1796871650,
+      "status": "excluded"
+    },
     "1715160": {
       "lastModified": 1729865438,
       "status": "indexed"
@@ -230806,7 +230822,7 @@
       "status": "excluded"
     },
     "1720770": {
-      "lastModified": 1718122025,
+      "lastModified": 1796923390,
       "status": "indexed"
     },
     "1720780": {
@@ -230882,7 +230898,7 @@
       "status": "indexed"
     },
     "1721110": {
-      "lastModified": 1793185433,
+      "lastModified": 1796979485,
       "status": "indexed"
     },
     "1721130": {
@@ -231130,7 +231146,7 @@
       "status": "indexed"
     },
     "1722670": {
-      "lastModified": 1785121029,
+      "lastModified": 1796948136,
       "status": "excluded"
     },
     "1722700": {
@@ -231938,7 +231954,7 @@
       "status": "indexed"
     },
     "1727990": {
-      "lastModified": 1794816866,
+      "lastModified": 1796979555,
       "status": "indexed"
     },
     "1728080": {
@@ -232454,7 +232470,7 @@
       "status": "indexed"
     },
     "1730790": {
-      "lastModified": 1794037505,
+      "lastModified": 1796945594,
       "status": "indexed"
     },
     "1730800": {
@@ -233402,7 +233418,7 @@
       "status": "excluded"
     },
     "1737110": {
-      "lastModified": 1796460907,
+      "lastModified": 1796923022,
       "status": "indexed"
     },
     "1737130": {
@@ -234006,7 +234022,7 @@
       "status": "indexed"
     },
     "1741170": {
-      "lastModified": 1790675124,
+      "lastModified": 1796979436,
       "status": "excluded"
     },
     "1741200": {
@@ -234106,7 +234122,7 @@
       "status": "indexed"
     },
     "1742040": {
-      "lastModified": 1796364785,
+      "lastModified": 1796992320,
       "status": "indexed"
     },
     "1742060": {
@@ -235042,7 +235058,7 @@
       "status": "indexed"
     },
     "1747470": {
-      "lastModified": 1796811060,
+      "lastModified": 1796920672,
       "status": "excluded"
     },
     "1747490": {
@@ -235174,7 +235190,7 @@
       "status": "excluded"
     },
     "1748160": {
-      "lastModified": 1796235123,
+      "lastModified": 1796947646,
       "status": "indexed"
     },
     "1748170": {
@@ -235622,7 +235638,7 @@
       "status": "indexed"
     },
     "1750840": {
-      "lastModified": 1796498873,
+      "lastModified": 1796991486,
       "status": "excluded"
     },
     "1750900": {
@@ -236062,7 +236078,7 @@
       "status": "excluded"
     },
     "1753870": {
-      "lastModified": 1786455160,
+      "lastModified": 1796946544,
       "status": "indexed"
     },
     "1753890": {
@@ -236642,7 +236658,7 @@
       "status": "excluded"
     },
     "1757300": {
-      "lastModified": 1796385304,
+      "lastModified": 1796895841,
       "status": "indexed"
     },
     "1757350": {
@@ -237758,7 +237774,7 @@
       "status": "indexed"
     },
     "1765250": {
-      "lastModified": 1789057812,
+      "lastModified": 1796853238,
       "status": "indexed"
     },
     "1765260": {
@@ -237834,7 +237850,7 @@
       "status": "indexed"
     },
     "1765670": {
-      "lastModified": 1756978781,
+      "lastModified": 1796880593,
       "status": "excluded"
     },
     "1765690": {
@@ -238330,7 +238346,7 @@
       "status": "indexed"
     },
     "1768860": {
-      "lastModified": 1794421801,
+      "lastModified": 1796821343,
       "status": "excluded"
     },
     "1768880": {
@@ -238394,7 +238410,7 @@
       "status": "indexed"
     },
     "1769200": {
-      "lastModified": 1780596050,
+      "lastModified": 1796918345,
       "status": "excluded"
     },
     "1769220": {
@@ -238502,7 +238518,7 @@
       "status": "excluded"
     },
     "1770010": {
-      "lastModified": 1707989050,
+      "lastModified": 1796904097,
       "status": "excluded"
     },
     "1770040": {
@@ -238710,7 +238726,7 @@
       "status": "indexed"
     },
     "1771300": {
-      "lastModified": 1777975568,
+      "lastModified": 1796829096,
       "status": "indexed"
     },
     "1771310": {
@@ -240190,7 +240206,7 @@
       "status": "indexed"
     },
     "1780990": {
-      "lastModified": 1760860009,
+      "lastModified": 1796839827,
       "status": "indexed"
     },
     "1781010": {
@@ -240246,8 +240262,8 @@
       "status": "indexed"
     },
     "1781270": {
-      "lastModified": 1736951040,
-      "status": "excluded"
+      "lastModified": 1796929202,
+      "status": "indexed"
     },
     "1781290": {
       "lastModified": 1709381702,
@@ -240422,7 +240438,7 @@
       "status": "excluded"
     },
     "1782330": {
-      "lastModified": 1796048831,
+      "lastModified": 1796984364,
       "status": "indexed"
     },
     "1782380": {
@@ -242158,7 +242174,7 @@
       "status": "indexed"
     },
     "1792780": {
-      "lastModified": 1796038401,
+      "lastModified": 1796903272,
       "status": "excluded"
     },
     "1792790": {
@@ -242370,7 +242386,7 @@
       "status": "excluded"
     },
     "1794000": {
-      "lastModified": 1796758200,
+      "lastModified": 1796843883,
       "status": "excluded"
     },
     "1794020": {
@@ -242630,7 +242646,7 @@
       "status": "excluded"
     },
     "1795260": {
-      "lastModified": 1729762584,
+      "lastModified": 1796904060,
       "status": "excluded"
     },
     "1795310": {
@@ -243902,7 +243918,7 @@
       "status": "excluded"
     },
     "1803110": {
-      "lastModified": 1791369292,
+      "lastModified": 1796855360,
       "status": "excluded"
     },
     "1803140": {
@@ -244294,7 +244310,7 @@
       "status": "indexed"
     },
     "1805110": {
-      "lastModified": 1793629013,
+      "lastModified": 1796919441,
       "status": "indexed"
     },
     "1805130": {
@@ -244374,7 +244390,7 @@
       "status": "excluded"
     },
     "1805480": {
-      "lastModified": 1781263604,
+      "lastModified": 1796989036,
       "status": "indexed"
     },
     "1805490": {
@@ -244570,7 +244586,7 @@
       "status": "excluded"
     },
     "1806640": {
-      "lastModified": 1732256526,
+      "lastModified": 1796876089,
       "status": "indexed"
     },
     "1806670": {
@@ -244822,7 +244838,7 @@
       "status": "indexed"
     },
     "1808130": {
-      "lastModified": 1755201092,
+      "lastModified": 1796871335,
       "status": "indexed"
     },
     "1808140": {
@@ -244906,7 +244922,7 @@
       "status": "indexed"
     },
     "1808500": {
-      "lastModified": 1796724920,
+      "lastModified": 1796894673,
       "status": "excluded"
     },
     "1808540": {
@@ -244998,7 +245014,7 @@
       "status": "excluded"
     },
     "1808960": {
-      "lastModified": 1793829110,
+      "lastModified": 1796856500,
       "status": "excluded"
     },
     "1808980": {
@@ -245138,7 +245154,7 @@
       "status": "indexed"
     },
     "1809960": {
-      "lastModified": 1729778662,
+      "lastModified": 1796808327,
       "status": "excluded"
     },
     "1810000": {
@@ -245690,7 +245706,7 @@
       "status": "indexed"
     },
     "1813250": {
-      "lastModified": 1781562696,
+      "lastModified": 1796846761,
       "status": "excluded"
     },
     "1813270": {
@@ -245698,7 +245714,7 @@
       "status": "indexed"
     },
     "1813290": {
-      "lastModified": 1796159689,
+      "lastModified": 1796933700,
       "status": "excluded"
     },
     "1813300": {
@@ -246550,7 +246566,7 @@
       "status": "excluded"
     },
     "1818450": {
-      "lastModified": 1796326672,
+      "lastModified": 1796813736,
       "status": "indexed"
     },
     "1818470": {
@@ -246914,7 +246930,7 @@
       "status": "indexed"
     },
     "1820470": {
-      "lastModified": 1711560774,
+      "lastModified": 1796911937,
       "status": "indexed"
     },
     "1820480": {
@@ -247174,7 +247190,7 @@
       "status": "excluded"
     },
     "1822000": {
-      "lastModified": 1796604731,
+      "lastModified": 1796846790,
       "status": "excluded"
     },
     "1822010": {
@@ -247686,7 +247702,7 @@
       "status": "indexed"
     },
     "1824960": {
-      "lastModified": 1761310209,
+      "lastModified": 1796833750,
       "status": "indexed"
     },
     "1824970": {
@@ -247886,7 +247902,7 @@
       "status": "indexed"
     },
     "1826060": {
-      "lastModified": 1795028399,
+      "lastModified": 1796879476,
       "status": "indexed"
     },
     "1826070": {
@@ -248258,7 +248274,7 @@
       "status": "indexed"
     },
     "1828280": {
-      "lastModified": 1796522029,
+      "lastModified": 1796877542,
       "status": "excluded"
     },
     "1828310": {
@@ -248954,7 +248970,7 @@
       "status": "indexed"
     },
     "1832050": {
-      "lastModified": 1794933136,
+      "lastModified": 1796855765,
       "status": "indexed"
     },
     "1832070": {
@@ -249118,7 +249134,7 @@
       "status": "indexed"
     },
     "1833210": {
-      "lastModified": 1792788711,
+      "lastModified": 1796825736,
       "status": "excluded"
     },
     "1833240": {
@@ -249782,7 +249798,7 @@
       "status": "indexed"
     },
     "1837140": {
-      "lastModified": 1794816879,
+      "lastModified": 1796979705,
       "status": "indexed"
     },
     "1837160": {
@@ -249886,7 +249902,7 @@
       "status": "indexed"
     },
     "1837690": {
-      "lastModified": 1790897189,
+      "lastModified": 1796924156,
       "status": "indexed"
     },
     "1837700": {
@@ -250298,7 +250314,7 @@
       "status": "indexed"
     },
     "1839950": {
-      "lastModified": 1794442786,
+      "lastModified": 1796897121,
       "status": "indexed"
     },
     "1839960": {
@@ -250634,7 +250650,7 @@
       "status": "excluded"
     },
     "1841660": {
-      "lastModified": 1795810495,
+      "lastModified": 1796986333,
       "status": "excluded"
     },
     "1841690": {
@@ -250974,7 +250990,7 @@
       "status": "indexed"
     },
     "1843790": {
-      "lastModified": 1765263606,
+      "lastModified": 1796871809,
       "status": "excluded"
     },
     "1843800": {
@@ -251186,7 +251202,7 @@
       "status": "excluded"
     },
     "1845250": {
-      "lastModified": 1794937506,
+      "lastModified": 1796906836,
       "status": "indexed"
     },
     "1845280": {
@@ -251890,7 +251906,7 @@
       "status": "indexed"
     },
     "1849300": {
-      "lastModified": 1703102038,
+      "lastModified": 1796821458,
       "status": "indexed"
     },
     "1849310": {
@@ -252290,7 +252306,7 @@
       "status": "excluded"
     },
     "1851810": {
-      "lastModified": 1796140598,
+      "lastModified": 1796930630,
       "status": "excluded"
     },
     "1851840": {
@@ -252510,7 +252526,7 @@
       "status": "indexed"
     },
     "1853440": {
-      "lastModified": 1795158286,
+      "lastModified": 1796989453,
       "status": "excluded"
     },
     "1853510": {
@@ -252958,7 +252974,7 @@
       "status": "excluded"
     },
     "1856270": {
-      "lastModified": 1647461291,
+      "lastModified": 1796826382,
       "status": "excluded"
     },
     "1856300": {
@@ -253050,7 +253066,7 @@
       "status": "indexed"
     },
     "1856980": {
-      "lastModified": 1795618112,
+      "lastModified": 1796846983,
       "status": "excluded"
     },
     "1856990": {
@@ -253082,7 +253098,7 @@
       "status": "indexed"
     },
     "1857090": {
-      "lastModified": 1796661701,
+      "lastModified": 1796993555,
       "status": "indexed"
     },
     "1857120": {
@@ -253158,7 +253174,7 @@
       "status": "indexed"
     },
     "1857660": {
-      "lastModified": 1783364830,
+      "lastModified": 1796935472,
       "status": "excluded"
     },
     "1857680": {
@@ -253198,7 +253214,7 @@
       "status": "indexed"
     },
     "1857950": {
-      "lastModified": 1790673186,
+      "lastModified": 1796832339,
       "status": "indexed"
     },
     "1857970": {
@@ -253310,7 +253326,7 @@
       "status": "excluded"
     },
     "1858740": {
-      "lastModified": 1643604925,
+      "lastModified": 1796869287,
       "status": "excluded"
     },
     "1858760": {
@@ -253514,7 +253530,7 @@
       "status": "indexed"
     },
     "1859790": {
-      "lastModified": 1765345345,
+      "lastModified": 1796849954,
       "status": "excluded"
     },
     "1859800": {
@@ -254034,7 +254050,7 @@
       "status": "indexed"
     },
     "1863000": {
-      "lastModified": 1743782145,
+      "lastModified": 1796846986,
       "status": "excluded"
     },
     "1863010": {
@@ -254152,6 +254168,10 @@
     "1863630": {
       "lastModified": 1651962343,
       "status": "indexed"
+    },
+    "1863640": {
+      "lastModified": 1796936303,
+      "status": "excluded"
     },
     "1863650": {
       "lastModified": 1782224651,
@@ -254334,7 +254354,7 @@
       "status": "excluded"
     },
     "1864730": {
-      "lastModified": 1793107249,
+      "lastModified": 1796891508,
       "status": "indexed"
     },
     "1864750": {
@@ -254470,7 +254490,7 @@
       "status": "indexed"
     },
     "1865670": {
-      "lastModified": 1790427015,
+      "lastModified": 1796875197,
       "status": "indexed"
     },
     "1865680": {
@@ -254654,7 +254674,7 @@
       "status": "indexed"
     },
     "1866920": {
-      "lastModified": 1796640673,
+      "lastModified": 1796975329,
       "status": "indexed"
     },
     "1866960": {
@@ -255458,7 +255478,7 @@
       "status": "excluded"
     },
     "1871460": {
-      "lastModified": 1796755404,
+      "lastModified": 1796810710,
       "status": "excluded"
     },
     "1871470": {
@@ -255638,7 +255658,7 @@
       "status": "indexed"
     },
     "1872510": {
-      "lastModified": 1785584300,
+      "lastModified": 1796829214,
       "status": "indexed"
     },
     "1872520": {
@@ -255990,7 +256010,7 @@
       "status": "indexed"
     },
     "1874860": {
-      "lastModified": 1796209344,
+      "lastModified": 1796983953,
       "status": "excluded"
     },
     "1874880": {
@@ -256014,7 +256034,7 @@
       "status": "indexed"
     },
     "1875060": {
-      "lastModified": 1795441997,
+      "lastModified": 1796848226,
       "status": "indexed"
     },
     "1875100": {
@@ -256306,7 +256326,7 @@
       "status": "excluded"
     },
     "1876880": {
-      "lastModified": 1772167510,
+      "lastModified": 1796978726,
       "status": "indexed"
     },
     "1876890": {
@@ -257878,7 +257898,7 @@
       "status": "indexed"
     },
     "1886910": {
-      "lastModified": 1794396038,
+      "lastModified": 1796828116,
       "status": "indexed"
     },
     "1886930": {
@@ -259461,6 +259481,10 @@
       "lastModified": 1790810218,
       "status": "indexed"
     },
+    "1896910": {
+      "lastModified": 1796930094,
+      "status": "excluded"
+    },
     "1896930": {
       "lastModified": 1652861449,
       "status": "indexed"
@@ -259902,7 +259926,7 @@
       "status": "indexed"
     },
     "1899400": {
-      "lastModified": 1785584254,
+      "lastModified": 1796829193,
       "status": "indexed"
     },
     "1899430": {
@@ -260846,7 +260870,7 @@
       "status": "excluded"
     },
     "1905550": {
-      "lastModified": 1796754329,
+      "lastModified": 1796820944,
       "status": "excluded"
     },
     "1905580": {
@@ -261546,7 +261570,7 @@
       "status": "indexed"
     },
     "1909840": {
-      "lastModified": 1795782388,
+      "lastModified": 1796904996,
       "status": "indexed"
     },
     "1909850": {
@@ -261866,7 +261890,7 @@
       "status": "indexed"
     },
     "1911610": {
-      "lastModified": 1795712884,
+      "lastModified": 1796959665,
       "status": "indexed"
     },
     "1911620": {
@@ -261889,13 +261913,105 @@
       "lastModified": 1664740656,
       "status": "excluded"
     },
+    "1911760": {
+      "lastModified": 1792427454,
+      "status": "excluded"
+    },
+    "1911770": {
+      "lastModified": 1796985795,
+      "status": "excluded"
+    },
+    "1911780": {
+      "lastModified": 1700676103,
+      "status": "indexed"
+    },
+    "1911800": {
+      "lastModified": 1709327081,
+      "status": "indexed"
+    },
     "1911860": {
       "lastModified": 1782224518,
       "status": "indexed"
     },
     "1911870": {
-      "lastModified": 1795450069,
+      "lastModified": 1796833325,
       "status": "excluded"
+    },
+    "1911900": {
+      "lastModified": 1759813198,
+      "status": "indexed"
+    },
+    "1911940": {
+      "lastModified": 1785050462,
+      "status": "indexed"
+    },
+    "1911960": {
+      "lastModified": 1652545029,
+      "status": "indexed"
+    },
+    "1911980": {
+      "lastModified": 1651198952,
+      "status": "indexed"
+    },
+    "1911990": {
+      "lastModified": 1654789156,
+      "status": "excluded"
+    },
+    "1912130": {
+      "lastModified": 1710542253,
+      "status": "indexed"
+    },
+    "1912140": {
+      "lastModified": 1688085774,
+      "status": "indexed"
+    },
+    "1912170": {
+      "lastModified": 1676083573,
+      "status": "indexed"
+    },
+    "1912230": {
+      "lastModified": 1670328746,
+      "status": "indexed"
+    },
+    "1912330": {
+      "lastModified": 1789037046,
+      "status": "indexed"
+    },
+    "1912340": {
+      "lastModified": 1653018501,
+      "status": "excluded"
+    },
+    "1912380": {
+      "lastModified": 1755258029,
+      "status": "indexed"
+    },
+    "1912410": {
+      "lastModified": 1796114035,
+      "status": "indexed"
+    },
+    "1912420": {
+      "lastModified": 1745331344,
+      "status": "indexed"
+    },
+    "1912460": {
+      "lastModified": 1685900395,
+      "status": "indexed"
+    },
+    "1912480": {
+      "lastModified": 1653507631,
+      "status": "indexed"
+    },
+    "1912490": {
+      "lastModified": 1789902806,
+      "status": "indexed"
+    },
+    "1912560": {
+      "lastModified": 1698407456,
+      "status": "indexed"
+    },
+    "1912630": {
+      "lastModified": 1725039062,
+      "status": "indexed"
     },
     "1915990": {
       "lastModified": 1671470997,
